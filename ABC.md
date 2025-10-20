@@ -9,7 +9,7 @@ graph TD
     end
 
     subgraph "Nível 3: Acesso (Cômodos)"
-        Acesso1[Switch Acesso - Cômodo 1]
+        Acesso1[Switch Acesso - Cômodo 1.0]
         Acesso2[Switch Acesso - Cômodo 2]
         Acesso3[Switch Acesso - Cômodo 3]
         Acesso4[Switch Acesso - Cômodo 4]
